@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/edu-stream/static/css/main.30097ff4.css",
+    "main.js": "/edu-stream/static/js/main.b4a98b15.js",
+    "index.html": "/edu-stream/index.html",
+    "main.30097ff4.css.map": "/edu-stream/static/css/main.30097ff4.css.map",
+    "main.b4a98b15.js.map": "/edu-stream/static/js/main.b4a98b15.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30097ff4.css",
+    "static/js/main.b4a98b15.js"
+  ]
+}
